@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"81b6336739ae8171","x":877,"y":-797,"width":400,"height":400,"type":"file","file":"pythonNote/01. Projects/파이썬 발표/데모 코드 정리.md"},
+		{"id":"00b4581a51cd3683","x":1322,"y":-797,"width":400,"height":400,"type":"file","file":"pythonNote/01. Projects/파이썬 발표/발표 스크립트.md"},
+		{"id":"9dc7a60b31fd468b","x":1767,"y":-797,"width":400,"height":400,"type":"file","file":"pythonNote/01. Projects/파이썬 발표/발표개요.md"},
+		{"id":"93429b44504d4a56","x":2212,"y":-797,"width":400,"height":400,"type":"file","file":"pythonNote/03. Resources/어서와 파이썬은 처음이지.md"},
+		{"id":"541f38e40ed080a5","x":2657,"y":-797,"width":400,"height":400,"type":"file","file":"pythonNote/02. Areas/Python 공부.md"}
+	],
+	"edges":[]
+}
